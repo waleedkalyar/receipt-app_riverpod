@@ -1,0 +1,27 @@
+name: data
+description: Voucher Receipt Data layer.
+publish_to: none
+version: 1.0.0
+
+
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  equatable: ^2.0.5
+  http: ^1.1.0
+  image: ^4.1.3
+  http_status: ^3.2.0
+  json_annotation: ^4.9.0
+  flutter_injections: ^1.1.2
+  domain:
+    path: ../domain/
+  shared_preferences: ^2.5.3
+
+
+dev_dependencies:
+  json_serializable: ^6.8.0
+  build_runner: ^2.4.13

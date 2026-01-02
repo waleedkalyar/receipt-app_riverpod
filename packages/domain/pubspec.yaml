@@ -1,0 +1,10 @@
+name: domain
+description: Voucher Receipt domain layer.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  equatable: ^2.0.5

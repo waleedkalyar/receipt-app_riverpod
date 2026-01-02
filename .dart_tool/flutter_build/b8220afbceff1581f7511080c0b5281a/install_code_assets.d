@@ -1,0 +1,1 @@
+ /Users/smc/Documents/Flutter/receipt_voucher/.dart_tool/flutter_build/b8220afbceff1581f7511080c0b5281a/native_assets.json: 
